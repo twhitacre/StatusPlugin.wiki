@@ -1,0 +1,3 @@
+Welcome to the StatusPlugin wiki!
+
+More coming soon...
