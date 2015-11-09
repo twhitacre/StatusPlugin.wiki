@@ -1,7 +1,7 @@
 1. Go [HERE](https://chrome.google.com/webstore/detail/tiy-atlanta-student-statu/hfhgjeagjimleplolgfjcddkbkhbjmgd) and click the "Add to Chrome" button.
 2. After it is added, open up your Chrome Extensions page - [HERE](chrome://extensions/)
 3. Scroll down until you find the "TIY Atlanta: Student Status" extension and click the `options` link below it.
-4. One the options page, you will need a few things. [See FAQ for questions](https://github.com/twhitacre/StatusPlugin/wiki/Help)
+4. On the options page, you will need a few things. [See FAQ for questions](https://github.com/twhitacre/StatusPlugin/wiki/Help)
   - A Github Personal Access Token
   - Your Class organization (case sensitive)
   - Your Github Username (case sensitive)
